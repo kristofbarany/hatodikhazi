@@ -1,0 +1,14 @@
+/home/kristof/Documents/csharp/hatodikhazi/bin/Debug/net7.0/hatodikhazi
+/home/kristof/Documents/csharp/hatodikhazi/bin/Debug/net7.0/hatodikhazi.deps.json
+/home/kristof/Documents/csharp/hatodikhazi/bin/Debug/net7.0/hatodikhazi.runtimeconfig.json
+/home/kristof/Documents/csharp/hatodikhazi/bin/Debug/net7.0/hatodikhazi.dll
+/home/kristof/Documents/csharp/hatodikhazi/bin/Debug/net7.0/hatodikhazi.pdb
+/home/kristof/Documents/csharp/hatodikhazi/obj/Debug/net7.0/hatodikhazi.GeneratedMSBuildEditorConfig.editorconfig
+/home/kristof/Documents/csharp/hatodikhazi/obj/Debug/net7.0/hatodikhazi.AssemblyInfoInputs.cache
+/home/kristof/Documents/csharp/hatodikhazi/obj/Debug/net7.0/hatodikhazi.AssemblyInfo.cs
+/home/kristof/Documents/csharp/hatodikhazi/obj/Debug/net7.0/hatodikhazi.csproj.CoreCompileInputs.cache
+/home/kristof/Documents/csharp/hatodikhazi/obj/Debug/net7.0/hatodikhazi.dll
+/home/kristof/Documents/csharp/hatodikhazi/obj/Debug/net7.0/refint/hatodikhazi.dll
+/home/kristof/Documents/csharp/hatodikhazi/obj/Debug/net7.0/hatodikhazi.pdb
+/home/kristof/Documents/csharp/hatodikhazi/obj/Debug/net7.0/hatodikhazi.genruntimeconfig.cache
+/home/kristof/Documents/csharp/hatodikhazi/obj/Debug/net7.0/ref/hatodikhazi.dll
